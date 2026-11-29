@@ -37,3 +37,7 @@ Run `lake build` and `lake env leanchecker Solution` with the pinned Lean toolch
 * Richard Elman, Nikita Karpenko, and Alexander Merkurjev, *The Algebraic and Geometric Theory of Quadratic Forms*, Corollary 36.4 (2008). [DOI](https://doi.org/10.1090/coll/056)
 
 The Lean source is licensed under Apache-2.0. The two definitions and three theorem statements are adapted verbatim from the Apache-2.0 Formal Conjectures project.
+
+## Development & Verification
+- **Production:** Under human maintainer direction (`Eonwoo Yoo`), the AI coding agent (`Codex in Orca (gpt-6.2-astra)`) drafted the original Lean 4 proof modules and packaging from the cited mathematical sources and pinned upstream statements.
+- **Self-assessment:** The maintainer (`Eonwoo Yoo`) audited statement and definition fidelity, Mathlib-only source originality, `0 sorry` outside `Challenge.lean`, standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and independent verification via `lake build`, `leanchecker`, and Palomar Comparator (Lean, NanoDa, and con-ron). No independent human domain-expert mathematical referee has reviewed the proof.
