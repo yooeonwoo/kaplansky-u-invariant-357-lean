@@ -1,0 +1,57 @@
+version: "v0.4"
+
+project:
+  name: "Kaplansky's u-invariant cannot equal 3, 5, or 7"
+  description: >-
+    Proves that a field of characteristic different from two cannot have three,
+    five, or seven as the largest dimension of a nondegenerate anisotropic quadratic form.
+  authors: ["Eonwoo Yoo (yooeonwoo)"]
+  responsible_maintainers: ["Eonwoo Yoo (yooeonwoo)"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.NT", "math.RA"]
+  msc2020: ["11E04", "11E81"]
+
+sources:
+  - title: "Quadratic forms"
+    authors: ["Irving Kaplansky"]
+    id: "https://doi.org/10.2969/jmsj/00520200"
+    type: "paper"
+    location: "J. Math. Soc. Japan 5 (1953), 200–207, Theorem 2"
+    relationship: "formalizes"
+  - title: "Introduction to Quadratic Forms over Fields"
+    authors: ["T. Y. Lam"]
+    id: "https://doi.org/10.1090/gsm/067"
+    type: "book"
+    location: "Graduate Studies in Mathematics 67, AMS (2005), Proposition XI.6.8"
+    relationship: "formalizes"
+  - title: "The Algebraic and Geometric Theory of Quadratic Forms"
+    authors: ["Richard Elman", "Nikita Karpenko", "Alexander Merkurjev"]
+    id: "https://doi.org/10.1090/coll/056"
+    type: "book"
+    location: "AMS Colloquium Publications 56 (2008), Corollary 36.4"
+    relationship: "formalizes"
+  - title: "Formal Conjectures, Kaplansky's problem on the values of the u-invariant"
+    authors: ["The Formal Conjectures Authors"]
+    id: "https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb"
+    location: "FormalConjectures/Paper/KaplanskyUInvariant.lean and FormalConjecturesForMathlib/LinearAlgebra/QuadraticForm/UInvariant.lean"
+    type: "Lean source"
+    relationship: "adapts"
+    license: "Apache-2.0"
+    note: "Source of the two definitions and the three theorem statements."
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-astra"]
+      framework: "Codex in Orca"
+
+status:
+  scope: "The three exclusions for the classical u-invariant in characteristic different from two."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+review:
+  status: "self-assessed"

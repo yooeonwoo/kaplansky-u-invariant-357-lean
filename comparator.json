@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "definition_names": [],
+  "theorem_names": [
+    "KaplanskyUInvariant.u_invariant_values.variants.not_three",
+    "KaplanskyUInvariant.u_invariant_values.variants.not_five",
+    "KaplanskyUInvariant.u_invariant_values.variants.not_seven"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
